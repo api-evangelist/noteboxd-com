@@ -72,16 +72,103 @@ Noteboxd provides a public REST API for a massive social perfume encyclopedia, c
 
 Everything profiled for Noteboxd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/noteboxd-com/](https://apis.io/providers/noteboxd-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Noteboxd Public API](https://apis.io/apis/noteboxd-com/noteboxd-public-api/) — Public REST API providing fragrance, brand, note, perfumer and chart data. 19 paths documented in OpenAPI 3.2.0.
+- [Noteboxd Public API V1 API](https://apis.io/apis/noteboxd-com/noteboxd-public-api-v1-api/) — Fragrance, brand, note, perfumer, and chart data from Noteboxd. Authenticate with a project API key (`Authorization: Bearer nb_live_...`). Calls are billed…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Noteboxd Com Context](https://apis.io/jsonld/noteboxd-com/noteboxd-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Noteboxd API Rules](https://apis.io/rules/noteboxd-com/noteboxd-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Noteboxd Authentication](https://apis.io/security/noteboxd-com/noteboxd-com-authentication/)
+- [Noteboxd Domain Security](https://apis.io/security/noteboxd-com/noteboxd-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Noteboxd Plans Pricing](https://apis.io/plans/noteboxd-com/noteboxd-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Noteboxd Rate Limits](https://apis.io/rate-limits/noteboxd-com/noteboxd-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.noteboxd.com)
 - [Documentation](https://api.noteboxd.com/v1/openapi.json)
+- [Getting started](https://docs.noteboxd.com/quickstart)
+- [API reference](https://developers.noteboxd.com/)
+- [GitHub](https://github.com/Noteboxd)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/noteboxd-com/](https://apis.io/providers/noteboxd-com/).
+**Kin Score 50.6** — developing · rubric 0.30.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 61.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 44.8 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 23.0 |
+
+**Agent readiness 55.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/noteboxd-com/](https://apis.io/providers/noteboxd-com/).
 
 ## How this profile is made
 
